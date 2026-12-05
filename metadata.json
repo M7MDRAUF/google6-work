@@ -1,0 +1,6 @@
+{
+  "name": "Puget Sound Career Radar",
+  "description": "Evidence-grounded Greater Seattle and Puget Sound early-career technology job discovery platform with durable scheduling, downtime catch-up, strict identity deduplication, and high-thinking qualification analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
